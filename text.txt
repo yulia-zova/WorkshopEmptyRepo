@@ -1,0 +1,2 @@
+This is the example of text file for our repository. 
+This is a first attempt by Julia
